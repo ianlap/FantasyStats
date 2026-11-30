@@ -149,7 +149,7 @@
    },
    "away": {
     "team_id": 6,
-    "score": 158.34,
+    "score": 165.54,
     "lineup": [
      {
       "id": 4429795,
@@ -164,7 +164,7 @@
       "name": "Harold Fannin Jr.",
       "position": "TE",
       "slot": "TE",
-      "points": 3.5,
+      "points": 10.9,
       "projected": 11.46
      },
      {
@@ -260,7 +260,7 @@
       "name": "Browns D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 12.0,
+      "points": 9.0,
       "projected": 6.48
      },
      {
@@ -276,7 +276,7 @@
       "name": "Dylan Sampson",
       "position": "RB",
       "slot": "RB",
-      "points": 3.3,
+      "points": 6.1,
       "projected": 11.5
      },
      {
@@ -565,7 +565,7 @@
    "bracket": null,
    "home": {
     "team_id": 3,
-    "score": 89.4,
+    "score": 97.6,
     "lineup": [
      {
       "id": 4362238,
@@ -668,7 +668,7 @@
       "name": "Ashton Jeanty",
       "position": "RB",
       "slot": "RB",
-      "points": 5.6,
+      "points": 13.8,
       "projected": 15.66
      },
      {
@@ -994,7 +994,7 @@
    },
    "away": {
     "team_id": 12,
-    "score": 97.92,
+    "score": 101.82,
     "lineup": [
      {
       "id": 4361307,
@@ -1025,7 +1025,7 @@
       "name": "Quinshon Judkins",
       "position": "RB",
       "slot": "RB",
-      "points": 4.7,
+      "points": 8.6,
       "projected": 15.68
      },
      {
@@ -1131,7 +1131,7 @@
    "bracket": null,
    "home": {
     "team_id": 9,
-    "score": 92.0,
+    "score": 97.4,
     "lineup": [
      {
       "id": 4567048,
@@ -1258,7 +1258,7 @@
       "name": "Deshaun Watson",
       "position": "QB",
       "slot": "QB",
-      "points": 12.0,
+      "points": 17.4,
       "projected": 19.04
      },
      {
@@ -1410,7 +1410,7 @@
    "bracket": null,
    "home": {
     "team_id": 11,
-    "score": 104.8,
+    "score": 107.0,
     "lineup": [
      {
       "id": 4430878,
@@ -1513,7 +1513,7 @@
       "name": "KC Concepcion",
       "position": "WR",
       "slot": "FLEX",
-      "points": 9.1,
+      "points": 11.3,
       "projected": 12.37
      },
      {
@@ -1615,7 +1615,7 @@
       "name": "Michael Mayer",
       "position": "TE",
       "slot": "BE",
-      "points": 5.8,
+      "points": 18.3,
       "projected": 7.53
      },
      {
