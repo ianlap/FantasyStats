@@ -248,14 +248,6 @@
       "projected": 7.35
      },
      {
-      "id": 4430968,
-      "name": "Kimani Vidal",
-      "position": "RB",
-      "slot": "BE",
-      "points": 0,
-      "projected": 0.0
-     },
-     {
       "id": 4686361,
       "name": "Cam Little",
       "position": "K",
@@ -278,6 +270,14 @@
       "slot": "BE",
       "points": 0,
       "projected": 6.4
+     },
+     {
+      "id": 3068267,
+      "name": "Austin Ekeler",
+      "position": "RB",
+      "slot": "BE",
+      "points": 0,
+      "projected": 9.35
      }
     ]
    }
@@ -393,14 +393,6 @@
       "projected": 9.01
      },
      {
-      "id": -16005,
-      "name": "Browns D/ST",
-      "position": "D/ST",
-      "slot": "D/ST",
-      "points": 0,
-      "projected": 4.25
-     },
-     {
       "id": 4241389,
       "name": "CeeDee Lamb",
       "position": "WR",
@@ -417,12 +409,20 @@
       "projected": 9.34
      },
      {
-      "id": 4432773,
-      "name": "Brian Thomas Jr.",
+      "id": -16008,
+      "name": "Lions D/ST",
+      "position": "D/ST",
+      "slot": "D/ST",
+      "points": 0,
+      "projected": 5.06
+     },
+     {
+      "id": 4682648,
+      "name": "Malachi Fields",
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.77
+      "projected": 10.1
      }
     ]
    },
@@ -688,20 +688,20 @@
       "projected": 19.23
      },
      {
-      "id": -16020,
-      "name": "Jets D/ST",
-      "position": "D/ST",
-      "slot": "D/ST",
-      "points": 0,
-      "projected": 0.0
-     },
-     {
       "id": 3042519,
       "name": "Aaron Jones Sr.",
       "position": "RB",
       "slot": "BE",
       "points": 0,
       "projected": 10.95
+     },
+     {
+      "id": -16009,
+      "name": "Packers D/ST",
+      "position": "D/ST",
+      "slot": "D/ST",
+      "points": 0,
+      "projected": 7.07
      }
     ]
    },
@@ -822,14 +822,6 @@
       "projected": 6.11
      },
      {
-      "id": 4686422,
-      "name": "Xavier Hutchinson",
-      "position": "WR",
-      "slot": "BE",
-      "points": 0,
-      "projected": 6.48
-     },
-     {
       "id": 4368003,
       "name": "Andrei Iosivas",
       "position": "WR",
@@ -844,6 +836,14 @@
       "slot": "TE",
       "points": 0,
       "projected": 6.66
+     },
+     {
+      "id": 2977187,
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "slot": "BE",
+      "points": 0,
+      "projected": 8.1
      }
     ]
    }
@@ -975,20 +975,20 @@
       "projected": 10.69
      },
      {
-      "id": -16017,
-      "name": "Patriots D/ST",
+      "id": 3912547,
+      "name": "Sam Darnold",
+      "position": "QB",
+      "slot": "BE",
+      "points": 0,
+      "projected": 17.87
+     },
+     {
+      "id": -16021,
+      "name": "Eagles D/ST",
       "position": "D/ST",
       "slot": "BE",
       "points": 0,
-      "projected": 3.62
-     },
-     {
-      "id": 3150744,
-      "name": "Chase McLaughlin",
-      "position": "K",
-      "slot": "K",
-      "points": 0,
-      "projected": 9.07
+      "projected": 7.5
      }
     ]
    },
@@ -1279,7 +1279,7 @@
       "id": 3043078,
       "name": "Derrick Henry",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
       "projected": 0.0
      },
@@ -1303,23 +1303,15 @@
       "id": 4430027,
       "name": "Sam LaPorta",
       "position": "TE",
-      "slot": "BE",
+      "slot": "TE",
       "points": 0,
       "projected": 10.81
-     },
-     {
-      "id": 4035687,
-      "name": "Michael Pittman Jr.",
-      "position": "WR",
-      "slot": "IR",
-      "points": 0,
-      "projected": 5.79
      },
      {
       "id": 4038815,
       "name": "Rico Dowdle",
       "position": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0,
       "projected": 7.78
      },
@@ -1359,7 +1351,7 @@
       "id": 4036133,
       "name": "T.J. Hockenson",
       "position": "TE",
-      "slot": "TE",
+      "slot": "FLEX",
       "points": 0,
       "projected": 12.07
      },
@@ -1367,7 +1359,7 @@
       "id": 4870653,
       "name": "KC Concepcion",
       "position": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0,
       "projected": 10.14
      },
@@ -1380,20 +1372,28 @@
       "projected": 6.77
      },
      {
-      "id": -16033,
-      "name": "Ravens D/ST",
-      "position": "D/ST",
-      "slot": "BE",
-      "points": 0,
-      "projected": 0.0
-     },
-     {
       "id": 4870795,
       "name": "Makai Lemon",
       "position": "WR",
       "slot": "BE",
       "points": 0,
       "projected": 7.9
+     },
+     {
+      "id": 4432762,
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "slot": "QB",
+      "points": 0,
+      "projected": 13.14
+     },
+     {
+      "id": 4360698,
+      "name": "Joe Milton III",
+      "position": "QB",
+      "slot": "BE",
+      "points": 0,
+      "projected": 16.05
      }
     ]
    }
