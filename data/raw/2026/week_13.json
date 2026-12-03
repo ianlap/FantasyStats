@@ -47,7 +47,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 23.02
+      "projected": 22.27
      },
      {
       "id": 3915511,
@@ -79,7 +79,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 5.75
+      "projected": 5.64
      },
      {
       "id": 14880,
@@ -101,7 +101,7 @@
       "id": 5081432,
       "name": "Antonio Williams",
       "position": "WR",
-      "slot": "BE",
+      "slot": "IR",
       "points": 0,
       "projected": 0.0
      },
@@ -130,12 +130,20 @@
       "projected": 7.53
      },
      {
-      "id": 4870847,
-      "name": "Ja'Kobi Lane",
+      "id": 4430871,
+      "name": "Sean Tucker",
+      "position": "RB",
+      "slot": "BE",
+      "points": 0,
+      "projected": 7.77
+     },
+     {
+      "id": 5220680,
+      "name": "Ted Hurst III",
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 0.0
+      "projected": 8.41
      }
     ]
    },
@@ -235,7 +243,7 @@
       "id": 4242335,
       "name": "Jonathan Taylor",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
       "projected": 0.0
      },
@@ -275,7 +283,7 @@
       "id": 3068267,
       "name": "Austin Ekeler",
       "position": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0,
       "projected": 9.35
      }
@@ -294,7 +302,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 28.42
+      "projected": 28.41
      },
      {
       "id": 5083076,
@@ -302,7 +310,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 10.17
+      "projected": 10.8
      },
      {
       "id": 4429205,
@@ -316,9 +324,9 @@
       "id": 4568490,
       "name": "RJ Harvey",
       "position": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0,
-      "projected": 7.75
+      "projected": 8.74
      },
      {
       "id": 4695883,
@@ -332,9 +340,9 @@
       "id": 4429059,
       "name": "Woody Marks",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
-      "projected": 7.05
+      "projected": 7.06
      },
      {
       "id": 4431299,
@@ -385,14 +393,6 @@
       "projected": 9.69
      },
      {
-      "id": 4371733,
-      "name": "Kenny Gainwell",
-      "position": "RB",
-      "slot": "BE",
-      "points": 0,
-      "projected": 9.01
-     },
-     {
       "id": 4241389,
       "name": "CeeDee Lamb",
       "position": "WR",
@@ -406,7 +406,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 9.34
+      "projected": 9.47
      },
      {
       "id": -16008,
@@ -423,6 +423,14 @@
       "slot": "BE",
       "points": 0,
       "projected": 10.1
+     },
+     {
+      "id": 4685504,
+      "name": "Sam Roush",
+      "position": "TE",
+      "slot": "BE",
+      "points": 0,
+      "projected": 6.55
      }
     ]
    },
@@ -436,7 +444,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 13.4
+      "projected": 13.48
      },
      {
       "id": 4723086,
@@ -460,7 +468,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.83
+      "projected": 7.82
      },
      {
       "id": -16016,
@@ -476,15 +484,7 @@
       "position": "WR",
       "slot": "FLEX",
       "points": 0,
-      "projected": 13.09
-     },
-     {
-      "id": 4685261,
-      "name": "Germie Bernard",
-      "position": "WR",
-      "slot": "BE",
-      "points": 0,
-      "projected": 6.96
+      "projected": 13.19
      },
      {
       "id": 4723820,
@@ -548,7 +548,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 9.0
+      "projected": 9.03
      },
      {
       "id": -16002,
@@ -565,6 +565,14 @@
       "slot": "K",
       "points": 0,
       "projected": 10.47
+     },
+     {
+      "id": 3886598,
+      "name": "Jauan Jennings",
+      "position": "WR",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0.0
      }
     ]
    }
@@ -581,7 +589,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 18.71
+      "projected": 18.7
      },
      {
       "id": 4567750,
@@ -589,7 +597,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 11.74
+      "projected": 11.7
      },
      {
       "id": 4426348,
@@ -611,7 +619,7 @@
       "id": 4685278,
       "name": "Luther Burden III",
       "position": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0,
       "projected": 12.36
      },
@@ -627,9 +635,9 @@
       "id": 4373626,
       "name": "Tyler Allgeier",
       "position": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0,
-      "projected": 12.59
+      "projected": 12.63
      },
      {
       "id": 4685247,
@@ -701,7 +709,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 7.07
+      "projected": 7.15
      }
     ]
    },
@@ -769,7 +777,7 @@
       "id": 4429615,
       "name": "Zay Flowers",
       "position": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0,
       "projected": 0.0
      },
@@ -779,15 +787,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 6.94
-     },
-     {
-      "id": 3116164,
-      "name": "Mike Gesicki",
-      "position": "TE",
-      "slot": "BE",
-      "points": 0,
-      "projected": 6.79
+      "projected": 6.96
      },
      {
       "id": 4685382,
@@ -803,7 +803,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 18.34
+      "projected": 18.27
      },
      {
       "id": -16025,
@@ -811,7 +811,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 6.79
+      "projected": 6.87
      },
      {
       "id": 4362619,
@@ -819,7 +819,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 6.11
+      "projected": 12.63
      },
      {
       "id": 4368003,
@@ -827,23 +827,31 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 4.42
+      "projected": 8.96
      },
      {
-      "id": 2576925,
-      "name": "Darren Waller",
+      "id": 4243331,
+      "name": "Cade Otton",
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 6.66
+      "projected": 8.04
      },
      {
-      "id": 2977187,
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "slot": "BE",
+      "id": 17427,
+      "name": "Cairo Santos",
+      "position": "K",
+      "slot": "K",
       "points": 0,
-      "projected": 8.1
+      "projected": 8.51
+     },
+     {
+      "id": 4431268,
+      "name": "Chimere Dike",
+      "position": "WR",
+      "slot": "WR",
+      "points": 0,
+      "projected": 9.73
      }
     ]
    }
@@ -876,7 +884,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 13.84
+      "projected": 0.0
      },
      {
       "id": 3916387,
@@ -892,7 +900,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 10.34
+      "projected": 10.35
      },
      {
       "id": 3040151,
@@ -948,7 +956,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 3.53
+      "projected": 3.45
      },
      {
       "id": 3124679,
@@ -972,7 +980,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 10.69
+      "projected": 10.78
      },
      {
       "id": 3912547,
@@ -988,7 +996,7 @@
       "position": "D/ST",
       "slot": "BE",
       "points": 0,
-      "projected": 7.5
+      "projected": 6.98
      }
     ]
    },
@@ -1002,7 +1010,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 18.38
+      "projected": 18.37
      },
      {
       "id": 4372016,
@@ -1010,7 +1018,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 9.39
+      "projected": 9.38
      },
      {
       "id": 4426388,
@@ -1018,7 +1026,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 12.77
+      "projected": 12.76
      },
      {
       "id": 4360248,
@@ -1042,7 +1050,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 5.87
+      "projected": 5.86
      },
      {
       "id": 4685472,
@@ -1074,7 +1082,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 12.8
+      "projected": 12.71
      },
      {
       "id": 4702555,
@@ -1082,7 +1090,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 15.26
+      "projected": 15.61
      },
      {
       "id": 4685512,
@@ -1090,7 +1098,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 10.21
+      "projected": 10.22
      },
      {
       "id": 4426338,
@@ -1122,7 +1130,7 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 8.89
+      "projected": 8.96
      }
     ]
    }
@@ -1139,7 +1147,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 15.03
+      "projected": 15.38
      },
      {
       "id": 3126486,
@@ -1155,7 +1163,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 2.45
+      "projected": 0.0
      },
      {
       "id": 4685702,
@@ -1163,7 +1171,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 11.36
+      "projected": 11.67
      },
      {
       "id": 4036378,
@@ -1251,7 +1259,7 @@
       "position": "WR",
       "slot": "FLEX",
       "points": 0,
-      "projected": 10.33
+      "projected": 10.32
      },
      {
       "id": 4258173,
@@ -1305,7 +1313,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 10.81
+      "projected": 10.8
      },
      {
       "id": 4038815,
@@ -1322,14 +1330,6 @@
       "slot": "BE",
       "points": 0,
       "projected": 6.04
-     },
-     {
-      "id": -16014,
-      "name": "Rams D/ST",
-      "position": "D/ST",
-      "slot": "D/ST",
-      "points": 0,
-      "projected": 4.87
      },
      {
       "id": 3116365,
@@ -1361,7 +1361,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 10.14
+      "projected": 10.73
      },
      {
       "id": 4696044,
@@ -1383,7 +1383,7 @@
       "id": 4432762,
       "name": "Shedeur Sanders",
       "position": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0,
       "projected": 13.14
      },
@@ -1391,9 +1391,17 @@
       "id": 4360698,
       "name": "Joe Milton III",
       "position": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0,
-      "projected": 16.05
+      "projected": 16.0
+     },
+     {
+      "id": -16012,
+      "name": "Chiefs D/ST",
+      "position": "D/ST",
+      "slot": "D/ST",
+      "points": 0,
+      "projected": 4.82
      }
     ]
    }
@@ -1432,7 +1440,7 @@
       "id": 4696981,
       "name": "Cam Skattebo",
       "position": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0,
       "projected": 11.32
      },
@@ -1458,13 +1466,13 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 11.16
+      "projected": 11.15
      },
      {
       "id": 4575131,
       "name": "Jacory Croskey-Merritt",
       "position": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0,
       "projected": 12.58
      },
@@ -1490,7 +1498,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 10.95
+      "projected": 0.0
      },
      {
       "id": 4360438,
@@ -1512,14 +1520,6 @@
       "id": 15864,
       "name": "Geno Smith",
       "position": "QB",
-      "slot": "QB",
-      "points": 0,
-      "projected": 0.0
-     },
-     {
-      "id": 4360689,
-      "name": "Tyler Shough",
-      "position": "QB",
       "slot": "BE",
       "points": 0,
       "projected": 0.0
@@ -1530,7 +1530,15 @@
       "position": "D/ST",
       "slot": "BE",
       "points": 0,
-      "projected": 4.79
+      "projected": 4.84
+     },
+     {
+      "id": 3052587,
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "slot": "QB",
+      "points": 0,
+      "projected": 16.51
      }
     ]
    },
@@ -1544,7 +1552,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 21.23
+      "projected": 22.14
      },
      {
       "id": 3918298,
@@ -1568,7 +1576,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.15
+      "projected": 7.65
      },
      {
       "id": 4429096,
@@ -1624,7 +1632,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 16.66
+      "projected": 0.0
      },
      {
       "id": 4431459,
@@ -1664,7 +1672,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 3.27
+      "projected": 3.35
      }
     ]
    }
