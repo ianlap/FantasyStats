@@ -7,7 +7,7 @@
    "bracket": null,
    "home": {
     "team_id": 2,
-    "score": 147.18,
+    "score": 153.28,
     "lineup": [
      {
       "id": 4379399,
@@ -62,7 +62,7 @@
       "name": "Jaylen Warren",
       "position": "RB",
       "slot": "FLEX",
-      "points": 4.6,
+      "points": 11.7,
       "projected": 13.92
      },
      {
@@ -78,7 +78,7 @@
       "name": "Texans D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 5.0,
+      "points": 4.0,
       "projected": 5.66
      },
      {
@@ -94,7 +94,7 @@
       "name": "Pat Freiermuth",
       "position": "TE",
       "slot": "BE",
-      "points": 9.1,
+      "points": 12.8,
       "projected": 5.74
      },
      {
@@ -118,7 +118,7 @@
       "name": "Roman Wilson",
       "position": "WR",
       "slot": "BE",
-      "points": 0.0,
+      "points": 4.1,
       "projected": 6.1
      },
      {
@@ -204,7 +204,7 @@
       "name": "Tank Dell",
       "position": "WR",
       "slot": "BE",
-      "points": 3.5,
+      "points": 6.5,
       "projected": 7.72
      },
      {
@@ -341,7 +341,7 @@
       "name": "Woody Marks",
       "position": "RB",
       "slot": "BE",
-      "points": 4.6,
+      "points": 7.9,
       "projected": 7.04
      },
      {
@@ -762,7 +762,7 @@
       "name": "C.J. Stroud",
       "position": "QB",
       "slot": "BE",
-      "points": 4.38,
+      "points": 11.82,
       "projected": 15.19
      },
      {
@@ -860,7 +860,7 @@
    "bracket": null,
    "home": {
     "team_id": 1,
-    "score": 92.2,
+    "score": 93.4,
     "lineup": [
      {
       "id": 4870808,
@@ -899,7 +899,7 @@
       "name": "DK Metcalf",
       "position": "WR",
       "slot": "WR",
-      "points": 8.7,
+      "points": 9.9,
       "projected": 9.79
      },
      {
@@ -1002,7 +1002,7 @@
    },
    "away": {
     "team_id": 9,
-    "score": 125.32,
+    "score": 130.32,
     "lineup": [
      {
       "id": 4567048,
@@ -1049,7 +1049,7 @@
       "name": "Steelers D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 9.0,
+      "points": 8.0,
       "projected": 5.88
      },
      {
@@ -1113,7 +1113,7 @@
       "name": "Chris Boswell",
       "position": "K",
       "slot": "K",
-      "points": 1.0,
+      "points": 7.0,
       "projected": 8.12
      },
      {
@@ -1186,7 +1186,7 @@
       "name": "David Montgomery",
       "position": "RB",
       "slot": "BE",
-      "points": 4.3,
+      "points": 7.9,
       "projected": 8.97
      },
      {
@@ -1544,7 +1544,7 @@
    },
    "away": {
     "team_id": 10,
-    "score": 99.18,
+    "score": 100.68,
     "lineup": [
      {
       "id": 4362628,
@@ -1671,7 +1671,7 @@
       "name": "Dalton Schultz",
       "position": "TE",
       "slot": "TE",
-      "points": 0.0,
+      "points": 1.5,
       "projected": 7.1
      }
     ]
