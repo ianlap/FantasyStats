@@ -294,7 +294,7 @@
    "bracket": null,
    "home": {
     "team_id": 6,
-    "score": 99.5,
+    "score": 128.22,
     "lineup": [
      {
       "id": 4429795,
@@ -381,7 +381,7 @@
       "name": "Dak Prescott",
       "position": "QB",
       "slot": "QB",
-      "points": 0,
+      "points": 7.82,
       "projected": 17.27
      },
      {
@@ -397,7 +397,7 @@
       "name": "CeeDee Lamb",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 20.9,
       "projected": 20.4
      },
      {
@@ -436,7 +436,7 @@
    },
    "away": {
     "team_id": 3,
-    "score": 97.26,
+    "score": 113.86,
     "lineup": [
      {
       "id": 4362238,
@@ -563,7 +563,7 @@
       "name": "AJ Barner",
       "position": "TE",
       "slot": "TE",
-      "points": 0,
+      "points": 16.6,
       "projected": 9.49
      },
      {
@@ -581,7 +581,7 @@
    "bracket": null,
    "home": {
     "team_id": 5,
-    "score": 80.8,
+    "score": 84.8,
     "lineup": [
      {
       "id": 4374302,
@@ -628,7 +628,7 @@
       "name": "Brandon Aubrey",
       "position": "K",
       "slot": "K",
-      "points": 0,
+      "points": 4.0,
       "projected": 9.91
      },
      {
@@ -715,7 +715,7 @@
    },
    "away": {
     "team_id": 7,
-    "score": 59.96,
+    "score": 67.46,
     "lineup": [
      {
       "id": 4430807,
@@ -730,7 +730,7 @@
       "name": "George Pickens",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 5.3,
       "projected": 14.86
      },
      {
@@ -842,7 +842,7 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 2.2,
       "projected": 8.13
      },
      {
@@ -860,7 +860,7 @@
    "bracket": null,
    "home": {
     "team_id": 1,
-    "score": 93.4,
+    "score": 101.0,
     "lineup": [
      {
       "id": 4870808,
@@ -875,7 +875,7 @@
       "name": "Javonte Williams",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 7.6,
       "projected": 14.94
      },
      {
@@ -979,7 +979,7 @@
       "name": "Sam Darnold",
       "position": "QB",
       "slot": "BE",
-      "points": 0,
+      "points": 6.28,
       "projected": 17.86
      },
      {
@@ -1273,14 +1273,14 @@
    },
    "away": {
     "team_id": 11,
-    "score": 63.0,
+    "score": 79.4,
     "lineup": [
      {
       "id": 4430878,
       "name": "Jaxon Smith-Njigba",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 5.2,
       "projected": 24.87
      },
      {
@@ -1400,7 +1400,7 @@
       "name": "Emanuel Wilson",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 11.2,
       "projected": 8.82
      }
     ]
@@ -1521,7 +1521,7 @@
       "name": "Cowboys D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 0,
+      "points": -2.0,
       "projected": 4.75
      },
      {
@@ -1544,7 +1544,7 @@
    },
    "away": {
     "team_id": 10,
-    "score": 100.68,
+    "score": 140.18,
     "lineup": [
      {
       "id": 4362628,
@@ -1599,7 +1599,7 @@
       "name": "Seahawks D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 0,
+      "points": 13.0,
       "projected": 4.74
      },
      {
@@ -1647,7 +1647,7 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 26.5,
       "projected": 16.09
      },
      {
