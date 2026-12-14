@@ -117,7 +117,7 @@
       "id": 4686361,
       "name": "Cam Little",
       "position": "K",
-      "slot": "K",
+      "slot": "BE",
       "points": 0,
       "projected": 10.36
      },
@@ -252,7 +252,7 @@
       "name": "Bills D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 8.0,
+      "points": -6.0,
       "projected": 5.65
      },
      {
@@ -436,14 +436,14 @@
    },
    "away": {
     "team_id": 2,
-    "score": 118.28,
+    "score": 133.68,
     "lineup": [
      {
       "id": 4379399,
       "name": "James Cook III",
       "position": "RB",
       "slot": "FLEX",
-      "points": 11.3,
+      "points": 26.7,
       "projected": 17.5
      },
      {
@@ -581,7 +581,7 @@
    "bracket": null,
    "home": {
     "team_id": 9,
-    "score": 98.86,
+    "score": 105.06,
     "lineup": [
      {
       "id": 4567048,
@@ -612,7 +612,7 @@
       "name": "Dalton Kincaid",
       "position": "TE",
       "slot": "TE",
-      "points": 1.6,
+      "points": 7.8,
       "projected": 7.55
      },
      {
@@ -860,7 +860,7 @@
    "bracket": null,
    "home": {
     "team_id": 11,
-    "score": 99.86,
+    "score": 119.86,
     "lineup": [
      {
       "id": 4430878,
@@ -891,7 +891,7 @@
       "name": "DJ Moore",
       "position": "WR",
       "slot": "FLEX",
-      "points": 0.0,
+      "points": 20.0,
       "projected": 12.09
      },
      {
@@ -994,7 +994,7 @@
    },
    "away": {
     "team_id": 5,
-    "score": 122.16,
+    "score": 129.86,
     "lineup": [
      {
       "id": 4374302,
@@ -1025,7 +1025,7 @@
       "name": "Josh Jacobs",
       "position": "RB",
       "slot": "RB",
-      "points": 10.4,
+      "points": 18.1,
       "projected": 15.57
      },
      {
@@ -1131,7 +1131,7 @@
    "bracket": null,
    "home": {
     "team_id": 10,
-    "score": 74.52,
+    "score": 129.94,
     "lineup": [
      {
       "id": 4362628,
@@ -1146,7 +1146,7 @@
       "name": "Josh Allen",
       "position": "QB",
       "slot": "QB",
-      "points": 6.12,
+      "points": 35.14,
       "projected": 19.26
      },
      {
@@ -1210,7 +1210,7 @@
       "name": "Matthew Golden",
       "position": "WR",
       "slot": "WR",
-      "points": 0.0,
+      "points": 25.4,
       "projected": 16.66
      },
      {
@@ -1242,7 +1242,7 @@
       "name": "Tyler Bass",
       "position": "K",
       "slot": "K",
-      "points": 1.0,
+      "points": 2.0,
       "projected": 10.02
      },
      {
@@ -1265,7 +1265,7 @@
    },
    "away": {
     "team_id": 1,
-    "score": 72.12,
+    "score": 90.82,
     "lineup": [
      {
       "id": 4870808,
@@ -1336,7 +1336,7 @@
       "name": "Khalil Shakir",
       "position": "WR",
       "slot": "WR",
-      "points": 2.6,
+      "points": 21.3,
       "projected": 10.24
      },
      {
@@ -1544,7 +1544,7 @@
    },
    "away": {
     "team_id": 12,
-    "score": 74.34,
+    "score": 87.84,
     "lineup": [
      {
       "id": 4361307,
@@ -1575,7 +1575,7 @@
       "name": "Jordan Love",
       "position": "QB",
       "slot": "BE",
-      "points": 2.32,
+      "points": 29.28,
       "projected": 15.75
      },
      {
@@ -1583,7 +1583,7 @@
       "name": "Christian Watson",
       "position": "WR",
       "slot": "FLEX",
-      "points": 3.3,
+      "points": 16.8,
       "projected": 14.35
      },
      {
@@ -1659,20 +1659,20 @@
       "projected": 0.0
      },
      {
-      "id": 4362619,
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "slot": "RB",
-      "points": 0,
-      "projected": 0.0
-     },
-     {
       "id": 3116389,
       "name": "Samaje Perine",
       "position": "RB",
       "slot": "BE",
       "points": 3.1,
       "projected": 7.86
+     },
+     {
+      "id": 4038815,
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "slot": "RB",
+      "points": 0,
+      "projected": 7.08
      }
     ]
    }
