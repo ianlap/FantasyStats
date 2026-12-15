@@ -118,7 +118,7 @@
       "name": "Cam Little",
       "position": "K",
       "slot": "BE",
-      "points": 0,
+      "points": 9.0,
       "projected": 10.36
      },
      {
@@ -196,7 +196,7 @@
       "name": "Jakobi Meyers",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 23.8,
       "projected": 12.54
      },
      {
@@ -284,7 +284,7 @@
       "name": "Brenton Strange",
       "position": "TE",
       "slot": "BE",
-      "points": 0,
+      "points": 0.0,
       "projected": 7.73
      }
     ]
@@ -317,7 +317,7 @@
       "name": "Parker Washington",
       "position": "WR",
       "slot": "IR",
-      "points": 0,
+      "points": 0.0,
       "projected": 0.0
      },
      {
@@ -349,7 +349,7 @@
       "name": "Jaguars D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 0,
+      "points": 10.0,
       "projected": 6.81
      },
      {
@@ -381,7 +381,7 @@
       "name": "Trevor Lawrence",
       "position": "QB",
       "slot": "BE",
-      "points": 0,
+      "points": 7.2,
       "projected": 15.39
      },
      {
@@ -491,7 +491,7 @@
       "name": "Jaylen Warren",
       "position": "RB",
       "slot": "BE",
-      "points": 0,
+      "points": 9.4,
       "projected": 12.92
      },
      {
@@ -523,7 +523,7 @@
       "name": "Pat Freiermuth",
       "position": "TE",
       "slot": "BE",
-      "points": 0,
+      "points": 9.2,
       "projected": 6.63
      },
      {
@@ -547,7 +547,7 @@
       "name": "Roman Wilson",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 3.0,
       "projected": 2.39
      },
      {
@@ -581,7 +581,7 @@
    "bracket": null,
    "home": {
     "team_id": 9,
-    "score": 105.06,
+    "score": 116.06,
     "lineup": [
      {
       "id": 4567048,
@@ -620,7 +620,7 @@
       "name": "Steelers D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 0,
+      "points": 4.0,
       "projected": 6.03
      },
      {
@@ -676,7 +676,7 @@
       "name": "Chris Boswell",
       "position": "K",
       "slot": "K",
-      "points": 0,
+      "points": 11.0,
       "projected": 8.71
      },
      {
@@ -1131,7 +1131,7 @@
    "bracket": null,
    "home": {
     "team_id": 10,
-    "score": 129.94,
+    "score": 143.84,
     "lineup": [
      {
       "id": 4362628,
@@ -1218,7 +1218,7 @@
       "name": "Bhayshul Tuten",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 13.9,
       "projected": 12.32
      },
      {
@@ -1258,7 +1258,7 @@
       "name": "J.K. Dobbins",
       "position": "RB",
       "slot": "BE",
-      "points": 0,
+      "points": 10.7,
       "projected": 3.44
      }
     ]
@@ -1304,7 +1304,7 @@
       "name": "DK Metcalf",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 12.1,
       "projected": 9.9
      },
      {
@@ -1544,7 +1544,7 @@
    },
    "away": {
     "team_id": 12,
-    "score": 87.84,
+    "score": 92.34,
     "lineup": [
      {
       "id": 4361307,
@@ -1647,7 +1647,7 @@
       "name": "Ameer Abdullah",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 0.0,
       "projected": 2.44
      },
      {
@@ -1671,7 +1671,7 @@
       "name": "Rico Dowdle",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 4.5,
       "projected": 7.08
      }
     ]
