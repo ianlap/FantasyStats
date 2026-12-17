@@ -87,7 +87,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 12.06
+      "projected": 12.08
      },
      {
       "id": 4696044,
@@ -111,7 +111,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 16.42
+      "projected": 16.43
      },
      {
       "id": 4360698,
@@ -135,7 +135,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 7.5
+      "projected": 7.44
      }
     ]
    },
@@ -173,7 +173,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 12.99
+      "projected": 12.94
      },
      {
       "id": 4596448,
@@ -205,7 +205,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 12.52
+      "projected": 12.51
      },
      {
       "id": -16034,
@@ -253,7 +253,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.18
+      "projected": 7.15
      },
      {
       "id": 4430871,
@@ -302,7 +302,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 11.66
+      "projected": 11.67
      },
      {
       "id": 4429205,
@@ -393,22 +393,6 @@
       "projected": 8.81
      },
      {
-      "id": -16008,
-      "name": "Lions D/ST",
-      "position": "D/ST",
-      "slot": "D/ST",
-      "points": 0,
-      "projected": 6.0
-     },
-     {
-      "id": 4682648,
-      "name": "Malachi Fields",
-      "position": "WR",
-      "slot": "BE",
-      "points": 0,
-      "projected": 8.36
-     },
-     {
       "id": 4837248,
       "name": "Fernando Mendoza",
       "position": "QB",
@@ -417,12 +401,28 @@
       "projected": 14.4
      },
      {
-      "id": 3051876,
-      "name": "Evan Engram",
+      "id": 3054212,
+      "name": "Jonnu Smith",
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 5.05
+      "projected": 7.14
+     },
+     {
+      "id": -16028,
+      "name": "Commanders D/ST",
+      "position": "D/ST",
+      "slot": "D/ST",
+      "points": 0,
+      "projected": 6.92
+     },
+     {
+      "id": 4723820,
+      "name": "Omar Cooper Jr.",
+      "position": "WR",
+      "slot": "BE",
+      "points": 0,
+      "projected": 8.8
      }
     ]
    },
@@ -669,7 +669,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 19.92
+      "projected": 19.95
      }
     ]
    },
@@ -707,7 +707,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 9.92
+      "projected": 9.93
      },
      {
       "id": 4871023,
@@ -755,7 +755,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 11.03
+      "projected": 11.04
      },
      {
       "id": 4360438,
@@ -803,7 +803,7 @@
       "position": "K",
       "slot": "K",
       "points": 0,
-      "projected": 8.61
+      "projected": 0.0
      }
     ]
    }
@@ -978,7 +978,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 14.1
+      "projected": 14.09
      },
      {
       "id": 4036378,
@@ -1131,7 +1131,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 22.98
+      "projected": 22.99
      },
      {
       "id": 4366031,
@@ -1179,7 +1179,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 19.57
+      "projected": 20.63
      },
      {
       "id": -16027,
@@ -1217,7 +1217,7 @@
       "id": 3116164,
       "name": "Mike Gesicki",
       "position": "TE",
-      "slot": "TE",
+      "slot": "BE",
       "points": 0,
       "projected": 6.87
      },
@@ -1225,7 +1225,7 @@
       "id": 4243331,
       "name": "Cade Otton",
       "position": "TE",
-      "slot": "BE",
+      "slot": "TE",
       "points": 0,
       "projected": 9.22
      }
@@ -1313,7 +1313,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.72
+      "projected": 13.71
      },
      {
       "id": 4890973,
