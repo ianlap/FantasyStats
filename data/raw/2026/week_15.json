@@ -7,7 +7,7 @@
    "bracket": "winners",
    "home": {
     "team_id": 11,
-    "score": 17.5,
+    "score": 46.8,
     "lineup": [
      {
       "id": 4430878,
@@ -38,7 +38,7 @@
       "name": "DJ Moore",
       "position": "WR",
       "slot": "FLEX",
-      "points": 0.0,
+      "points": 29.3,
       "projected": 13.0
      },
      {
@@ -111,7 +111,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 7.43
+      "projected": 7.35
      },
      {
       "id": 4038941,
@@ -141,14 +141,14 @@
    },
    "away": {
     "team_id": 2,
-    "score": 4.6,
+    "score": 15.8,
     "lineup": [
      {
       "id": 4379399,
       "name": "James Cook III",
       "position": "RB",
       "slot": "RB",
-      "points": 0.3,
+      "points": 11.5,
       "projected": 17.85
      },
      {
@@ -277,7 +277,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 6.94
+      "projected": 7.11
      }
     ]
    }
@@ -286,7 +286,7 @@
    "bracket": "winners",
    "home": {
     "team_id": 6,
-    "score": 3.7,
+    "score": 15.2,
     "lineup": [
      {
       "id": 4429795,
@@ -341,7 +341,7 @@
       "name": "Rome Odunze",
       "position": "WR",
       "slot": "WR",
-      "points": 3.7,
+      "points": 15.2,
       "projected": 12.81
      },
      {
@@ -428,7 +428,7 @@
    },
    "away": {
     "team_id": 10,
-    "score": 13.94,
+    "score": 54.24,
     "lineup": [
      {
       "id": 4362628,
@@ -443,7 +443,7 @@
       "name": "Josh Allen",
       "position": "QB",
       "slot": "QB",
-      "points": 0.24,
+      "points": 32.54,
       "projected": 21.49
      },
      {
@@ -539,7 +539,7 @@
       "name": "Tyler Bass",
       "position": "K",
       "slot": "K",
-      "points": 0.0,
+      "points": 8.0,
       "projected": 9.4
      },
      {
@@ -820,7 +820,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 1,
-    "score": 35.7,
+    "score": 52.7,
     "lineup": [
      {
       "id": 4870808,
@@ -883,7 +883,7 @@
       "name": "Kyle Monangai",
       "position": "RB",
       "slot": "RB",
-      "points": 10.9,
+      "points": 12.9,
       "projected": 9.61
      },
      {
@@ -891,7 +891,7 @@
       "name": "Khalil Shakir",
       "position": "WR",
       "slot": "WR",
-      "points": 0.0,
+      "points": 25.0,
       "projected": 11.52
      },
      {
@@ -915,7 +915,7 @@
       "name": "Bears D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 11.0,
+      "points": 1.0,
       "projected": 4.02
      },
      {
@@ -956,7 +956,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 4.19
+      "projected": 8.11
      }
     ]
    },
@@ -1008,9 +1008,9 @@
       "id": 4711533,
       "name": "Ollie Gordon II",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
-      "projected": 13.58
+      "projected": 0.0
      },
      {
       "id": 4567104,
@@ -1061,14 +1061,6 @@
       "projected": 12.06
      },
      {
-      "id": 2576336,
-      "name": "Ameer Abdullah",
-      "position": "RB",
-      "slot": "BE",
-      "points": 0,
-      "projected": 0.04
-     },
-     {
       "id": 3116389,
       "name": "Samaje Perine",
       "position": "RB",
@@ -1091,6 +1083,14 @@
       "slot": "RB",
       "points": 0,
       "projected": 12.39
+     },
+     {
+      "id": 4685246,
+      "name": "Kaytron Allen",
+      "position": "RB",
+      "slot": "RB",
+      "points": 0,
+      "projected": 9.27
      }
     ]
    }
@@ -1187,7 +1187,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 7.85
+      "projected": 7.77
      },
      {
       "id": 4686361,
@@ -1203,7 +1203,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 10.89
+      "projected": 10.79
      },
      {
       "id": 3068267,
@@ -1241,7 +1241,7 @@
    },
    "away": {
     "team_id": 3,
-    "score": 39.98,
+    "score": 60.44,
     "lineup": [
      {
       "id": 4362238,
@@ -1304,7 +1304,7 @@
       "name": "Caleb Williams",
       "position": "QB",
       "slot": "QB",
-      "points": 12.08,
+      "points": 32.54,
       "projected": 16.8
      },
      {
@@ -1344,7 +1344,7 @@
       "name": "Bills D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 4.0,
+      "points": -1.0,
       "projected": 5.0
      },
      {
