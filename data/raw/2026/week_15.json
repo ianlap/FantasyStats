@@ -7,14 +7,14 @@
    "bracket": "winners",
    "home": {
     "team_id": 11,
-    "score": 0.0,
+    "score": 17.5,
     "lineup": [
      {
       "id": 4430878,
       "name": "Jaxon Smith-Njigba",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 17.5,
       "projected": 21.07
      },
      {
@@ -23,7 +23,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 13.38
+      "projected": 13.39
      },
      {
       "id": 4430737,
@@ -38,7 +38,7 @@
       "name": "DJ Moore",
       "position": "WR",
       "slot": "FLEX",
-      "points": 0,
+      "points": 0.0,
       "projected": 13.0
      },
      {
@@ -55,15 +55,7 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 4.51
-     },
-     {
-      "id": 4689936,
-      "name": "Jake Bates",
-      "position": "K",
-      "slot": "K",
-      "points": 0,
-      "projected": 8.52
+      "projected": 4.5
      },
      {
       "id": 4036133,
@@ -79,7 +71,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.63
+      "projected": 12.72
      },
      {
       "id": 4696044,
@@ -94,7 +86,7 @@
       "name": "Makai Lemon",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 10.4,
       "projected": 7.66
      },
      {
@@ -136,19 +128,27 @@
       "slot": "BE",
       "points": 12.2,
       "projected": 9.07
+     },
+     {
+      "id": 4869461,
+      "name": "Trey Smack",
+      "position": "K",
+      "slot": "K",
+      "points": 0,
+      "projected": 9.48
      }
     ]
    },
    "away": {
     "team_id": 2,
-    "score": 4.3,
+    "score": 4.6,
     "lineup": [
      {
       "id": 4379399,
       "name": "James Cook III",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 0.3,
       "projected": 17.85
      },
      {
@@ -197,7 +197,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 15.57
+      "projected": 15.56
      },
      {
       "id": 4361050,
@@ -205,7 +205,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 12.43
+      "projected": 12.46
      },
      {
       "id": -16034,
@@ -261,7 +261,7 @@
       "position": "RB",
       "slot": "FLEX",
       "points": 0,
-      "projected": 14.25
+      "projected": 15.38
      },
      {
       "id": 5220680,
@@ -286,7 +286,7 @@
    "bracket": "winners",
    "home": {
     "team_id": 6,
-    "score": 0.0,
+    "score": 3.7,
     "lineup": [
      {
       "id": 4429795,
@@ -294,7 +294,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 23.06
+      "projected": 22.92
      },
      {
       "id": 5083076,
@@ -302,7 +302,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 13.18
+      "projected": 11.87
      },
      {
       "id": 4429205,
@@ -341,8 +341,8 @@
       "name": "Rome Odunze",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
-      "projected": 12.79
+      "points": 3.7,
+      "projected": 12.81
      },
      {
       "id": 4432710,
@@ -350,7 +350,7 @@
       "position": "RB",
       "slot": "IR",
       "points": 0,
-      "projected": 0.0
+      "projected": 2.46
      },
      {
       "id": 4427095,
@@ -358,7 +358,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.33
+      "projected": 7.34
      },
      {
       "id": 2577417,
@@ -366,7 +366,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 16.57
+      "projected": 16.56
      },
      {
       "id": 2971573,
@@ -382,7 +382,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 20.36
+      "projected": 20.34
      },
      {
       "id": 5081397,
@@ -390,7 +390,7 @@
       "position": "RB",
       "slot": "FLEX",
       "points": 0,
-      "projected": 11.68
+      "projected": 11.53
      },
      {
       "id": 4837248,
@@ -428,7 +428,7 @@
    },
    "away": {
     "team_id": 10,
-    "score": 0.0,
+    "score": 13.94,
     "lineup": [
      {
       "id": 4362628,
@@ -443,7 +443,7 @@
       "name": "Josh Allen",
       "position": "QB",
       "slot": "QB",
-      "points": 0,
+      "points": 0.24,
       "projected": 21.49
      },
      {
@@ -460,7 +460,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 8.85
+      "projected": 8.84
      },
      {
       "id": 4429096,
@@ -483,7 +483,7 @@
       "name": "Seahawks D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 0,
+      "points": 6.0,
       "projected": 9.19
      },
      {
@@ -531,7 +531,7 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 7.7,
       "projected": 19.77
      },
      {
@@ -539,7 +539,7 @@
       "name": "Tyler Bass",
       "position": "K",
       "slot": "K",
-      "points": 0,
+      "points": 0.0,
       "projected": 9.4
      },
      {
@@ -565,7 +565,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 9,
-    "score": 0.0,
+    "score": 1.6,
     "lineup": [
      {
       "id": 4567048,
@@ -589,15 +589,15 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 12.24
+      "projected": 12.23
      },
      {
       "id": 4385690,
       "name": "Dalton Kincaid",
       "position": "TE",
       "slot": "TE",
-      "points": 0,
-      "projected": 7.77
+      "points": 1.6,
+      "projected": 7.78
      },
      {
       "id": -16023,
@@ -605,7 +605,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 7.43
+      "projected": 7.42
      },
      {
       "id": 4685472,
@@ -629,14 +629,14 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 15.16
+      "projected": 15.06
      },
      {
       "id": 3929630,
       "name": "Saquon Barkley",
       "position": "RB",
       "slot": "BE",
-      "points": 0,
+      "points": 7.6,
       "projected": 8.35
      },
      {
@@ -661,7 +661,7 @@
       "position": "K",
       "slot": "K",
       "points": 0,
-      "projected": 9.9
+      "projected": 0.0
      },
      {
       "id": 4429084,
@@ -715,7 +715,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 9.88
+      "projected": 9.89
      },
      {
       "id": 4871023,
@@ -723,7 +723,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 16.84
+      "projected": 16.85
      },
      {
       "id": 3916148,
@@ -763,7 +763,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 0.0
+      "projected": 10.71
      },
      {
       "id": 4360438,
@@ -803,7 +803,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 18.0
+      "projected": 17.97
      },
      {
       "id": 5082424,
@@ -820,7 +820,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 1,
-    "score": 13.8,
+    "score": 35.7,
     "lineup": [
      {
       "id": 4870808,
@@ -828,15 +828,15 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 11.01
+      "projected": 0.0
      },
      {
       "id": 4361579,
       "name": "Javonte Williams",
       "position": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0,
-      "projected": 15.51
+      "projected": 15.48
      },
      {
       "id": 4239993,
@@ -860,7 +860,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 11.46
+      "projected": 11.47
      },
      {
       "id": 3040151,
@@ -883,16 +883,16 @@
       "name": "Kyle Monangai",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
-      "projected": 9.6
+      "points": 10.9,
+      "projected": 9.61
      },
      {
       "id": 4373678,
       "name": "Khalil Shakir",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
-      "projected": 11.51
+      "points": 0.0,
+      "projected": 11.52
      },
      {
       "id": 3139477,
@@ -915,14 +915,14 @@
       "name": "Bears D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 0,
-      "projected": 4.1
+      "points": 11.0,
+      "projected": 4.02
      },
      {
       "id": 4360569,
       "name": "Jordan Mason",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
       "projected": 9.0
      },
@@ -931,7 +931,7 @@
       "name": "Sam Darnold",
       "position": "QB",
       "slot": "BE",
-      "points": 0,
+      "points": 16.74,
       "projected": 15.12
      },
      {
@@ -939,7 +939,7 @@
       "name": "Eagles D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 0,
+      "points": 2.0,
       "projected": 4.55
      },
      {
@@ -970,7 +970,7 @@
       "position": "TE",
       "slot": "TE",
       "points": 0,
-      "projected": 15.24
+      "projected": 15.21
      },
      {
       "id": 3126486,
@@ -1066,7 +1066,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 0.03
+      "projected": 0.04
      },
      {
       "id": 3116389,
@@ -1090,7 +1090,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 12.46
+      "projected": 12.39
      }
     ]
    }
@@ -1099,7 +1099,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 8,
-    "score": 22.58,
+    "score": 34.18,
     "lineup": [
      {
       "id": 16800,
@@ -1115,14 +1115,14 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 13.47
+      "projected": 12.53
      },
      {
       "id": 3121023,
       "name": "Dallas Goedert",
       "position": "TE",
       "slot": "BE",
-      "points": 0,
+      "points": 0.0,
       "projected": 0.0
      },
      {
@@ -1147,7 +1147,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 15.01
+      "projected": 15.0
      },
      {
       "id": 4685720,
@@ -1195,7 +1195,7 @@
       "position": "K",
       "slot": "K",
       "points": 0,
-      "projected": 9.69
+      "projected": 9.7
      },
      {
       "id": 4869645,
@@ -1209,7 +1209,7 @@
       "id": 3068267,
       "name": "Austin Ekeler",
       "position": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0,
       "projected": 7.77
      },
@@ -1233,15 +1233,15 @@
       "id": 4887558,
       "name": "Emanuel Wilson",
       "position": "RB",
-      "slot": "BE",
-      "points": 0,
+      "slot": "FLEX",
+      "points": 11.6,
       "projected": 7.6
      }
     ]
    },
    "away": {
     "team_id": 3,
-    "score": 0.0,
+    "score": 39.98,
     "lineup": [
      {
       "id": 4362238,
@@ -1256,7 +1256,7 @@
       "name": "Colston Loveland",
       "position": "TE",
       "slot": "IR",
-      "points": 0,
+      "points": 0.0,
       "projected": 0.0
      },
      {
@@ -1264,7 +1264,7 @@
       "name": "DeVonta Smith",
       "position": "WR",
       "slot": "FLEX",
-      "points": 0,
+      "points": 19.9,
       "projected": 14.73
      },
      {
@@ -1281,7 +1281,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 5.02
+      "projected": 4.93
      },
      {
       "id": 3916433,
@@ -1297,15 +1297,15 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.78
+      "projected": 7.79
      },
      {
       "id": 4431611,
       "name": "Caleb Williams",
       "position": "QB",
       "slot": "QB",
-      "points": 0,
-      "projected": 16.78
+      "points": 12.08,
+      "projected": 16.8
      },
      {
       "id": 4688813,
@@ -1321,7 +1321,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.65
+      "projected": 13.67
      },
      {
       "id": 4890973,
@@ -1337,15 +1337,15 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 8.18
+      "projected": 8.15
      },
      {
       "id": -16002,
       "name": "Bills D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 0,
-      "projected": 5.12
+      "points": 4.0,
+      "projected": 5.0
      },
      {
       "id": 5081335,
@@ -1360,7 +1360,7 @@
       "name": "AJ Barner",
       "position": "TE",
       "slot": "TE",
-      "points": 0,
+      "points": 8.0,
       "projected": 8.24
      },
      {
