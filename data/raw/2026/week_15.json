@@ -7,7 +7,7 @@
    "bracket": "winners",
    "home": {
     "team_id": 11,
-    "score": 93.22,
+    "score": 108.42,
     "lineup": [
      {
       "id": 4430878,
@@ -46,7 +46,7 @@
       "name": "Sam LaPorta",
       "position": "TE",
       "slot": "BE",
-      "points": 0,
+      "points": 6.3,
       "projected": 9.55
      },
      {
@@ -62,7 +62,7 @@
       "name": "T.J. Hockenson",
       "position": "TE",
       "slot": "TE",
-      "points": 0,
+      "points": 15.2,
       "projected": 11.66
      },
      {
@@ -141,7 +141,7 @@
    },
    "away": {
     "team_id": 2,
-    "score": 82.18,
+    "score": 101.58,
     "lineup": [
      {
       "id": 4379399,
@@ -156,7 +156,7 @@
       "name": "Justin Jefferson",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 19.4,
       "projected": 20.29
      },
      {
@@ -220,7 +220,7 @@
       "name": "Kirk Cousins",
       "position": "QB",
       "slot": "BE",
-      "points": 0,
+      "points": 18.78,
       "projected": 14.36
      },
      {
@@ -286,14 +286,14 @@
    "bracket": "winners",
    "home": {
     "team_id": 6,
-    "score": 100.64,
+    "score": 130.84,
     "lineup": [
      {
       "id": 4429795,
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 30.2,
       "projected": 22.92
      },
      {
@@ -309,7 +309,7 @@
       "name": "Jordan Addison",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 23.6,
       "projected": 9.13
      },
      {
@@ -588,7 +588,7 @@
       "name": "Jameson Williams",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 13.8,
       "projected": 12.23
      },
      {
@@ -923,7 +923,7 @@
       "name": "Jordan Mason",
       "position": "RB",
       "slot": "BE",
-      "points": 0,
+      "points": 3.8,
       "projected": 9.0
      },
      {
@@ -962,7 +962,7 @@
    },
    "away": {
     "team_id": 12,
-    "score": 81.1,
+    "score": 88.1,
     "lineup": [
      {
       "id": 4361307,
@@ -1017,7 +1017,7 @@
       "name": "Will Reichard",
       "position": "K",
       "slot": "K",
-      "points": 0,
+      "points": 7.0,
       "projected": 10.2
      },
      {
@@ -1146,7 +1146,7 @@
       "name": "Jared Goff",
       "position": "QB",
       "slot": "BE",
-      "points": 0,
+      "points": 6.58,
       "projected": 15.0
      },
      {
@@ -1241,7 +1241,7 @@
    },
    "away": {
     "team_id": 3,
-    "score": 117.44,
+    "score": 120.44,
     "lineup": [
      {
       "id": 4362238,
@@ -1280,7 +1280,7 @@
       "name": "Vikings D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 0,
+      "points": 3.0,
       "projected": 4.93
      },
      {
