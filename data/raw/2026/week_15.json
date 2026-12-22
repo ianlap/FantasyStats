@@ -102,7 +102,7 @@
       "name": "Chiefs D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 0,
+      "points": 6.0,
       "projected": 8.34
      },
      {
@@ -349,7 +349,7 @@
       "name": "TreVeyon Henderson",
       "position": "RB",
       "slot": "IR",
-      "points": 0,
+      "points": 0.0,
       "projected": 0.0
      },
      {
@@ -357,7 +357,7 @@
       "name": "DeMario Douglas",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 4.5,
       "projected": 7.33
      },
      {
@@ -565,14 +565,14 @@
    "bracket": "consolation",
    "home": {
     "team_id": 9,
-    "score": 94.7,
+    "score": 119.5,
     "lineup": [
      {
       "id": 4567048,
       "name": "Kenneth Walker III",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 24.8,
       "projected": 22.58
      },
      {
@@ -676,14 +676,14 @@
       "name": "Justin Tucker",
       "position": "K",
       "slot": "BE",
-      "points": 0,
+      "points": 8.0,
       "projected": 9.5
      }
     ]
    },
    "away": {
     "team_id": 4,
-    "score": 80.78,
+    "score": 91.98,
     "lineup": [
      {
       "id": 3117251,
@@ -738,7 +738,7 @@
       "name": "Travis Kelce",
       "position": "TE",
       "slot": "TE",
-      "points": 0,
+      "points": 11.2,
       "projected": 11.58
      },
      {
@@ -820,7 +820,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 1,
-    "score": 106.5,
+    "score": 112.96,
     "lineup": [
      {
       "id": 4870808,
@@ -899,7 +899,7 @@
       "name": "Patrick Mahomes",
       "position": "QB",
       "slot": "QB",
-      "points": 0,
+      "points": 6.46,
       "projected": 18.19
      },
      {
@@ -1049,7 +1049,7 @@
       "name": "Rashee Rice",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 2.7,
       "projected": 9.55
      },
      {
@@ -1099,7 +1099,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 8,
-    "score": 69.58,
+    "score": 85.98,
     "lineup": [
      {
       "id": 16800,
@@ -1114,7 +1114,7 @@
       "name": "Rhamondre Stevenson",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 16.4,
       "projected": 13.57
      },
      {
@@ -1170,7 +1170,7 @@
       "name": "A.J. Brown",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 0.0,
       "projected": 0.0
      },
      {
@@ -1241,7 +1241,7 @@
    },
    "away": {
     "team_id": 3,
-    "score": 120.44,
+    "score": 122.04,
     "lineup": [
      {
       "id": 4362238,
@@ -1296,7 +1296,7 @@
       "name": "Mack Hollins",
       "position": "WR",
       "slot": "BE",
-      "points": 0,
+      "points": 8.2,
       "projected": 7.78
      },
      {
@@ -1312,7 +1312,7 @@
       "name": "Josh Downs",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 1.6,
       "projected": 9.74
      },
      {
