@@ -15,7 +15,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 19.08
+      "projected": 18.61
      },
      {
       "id": 4426354,
@@ -63,7 +63,7 @@
       "position": "D/ST",
       "slot": "BE",
       "points": 0,
-      "projected": 5.1
+      "projected": 5.02
      },
      {
       "id": 4429615,
@@ -71,7 +71,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.99
+      "projected": 13.97
      },
      {
       "id": 4685382,
@@ -79,13 +79,13 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 14.1
+      "projected": 15.34
      },
      {
       "id": 4360310,
       "name": "Trevor Lawrence",
       "position": "QB",
-      "slot": "IR",
+      "slot": "QB",
       "points": 0,
       "projected": 19.42
      },
@@ -93,9 +93,9 @@
       "id": -16025,
       "name": "49ers D/ST",
       "position": "D/ST",
-      "slot": "D/ST",
+      "slot": "BE",
       "points": 0,
-      "projected": 5.26
+      "projected": 5.18
      },
      {
       "id": 4883647,
@@ -114,14 +114,6 @@
       "projected": 12.71
      },
      {
-      "id": 4699354,
-      "name": "Harrison Wallace III",
-      "position": "WR",
-      "slot": "BE",
-      "points": 0,
-      "projected": 10.18
-     },
-     {
       "id": 3124679,
       "name": "Jason Sanders",
       "position": "K",
@@ -130,20 +122,20 @@
       "projected": 12.62
      },
      {
-      "id": 4568024,
-      "name": "Josh Williams",
+      "id": 4241474,
+      "name": "Brian Robinson Jr.",
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 8.2
+      "projected": 5.38
      },
      {
-      "id": 4426339,
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "slot": "QB",
+      "id": -16018,
+      "name": "Saints D/ST",
+      "position": "D/ST",
+      "slot": "D/ST",
       "points": 0,
-      "projected": 17.45
+      "projected": 7.86
      }
     ]
    },
@@ -165,7 +157,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 15.39
+      "projected": 15.38
      },
      {
       "id": 4430737,
@@ -197,7 +189,7 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 4.18
+      "projected": 4.59
      },
      {
       "id": 4036133,
@@ -261,7 +253,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 17.32
+      "projected": 17.31
      },
      {
       "id": 4429025,
@@ -269,7 +261,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.95
+      "projected": 8.48
      },
      {
       "id": 4869461,
@@ -579,7 +571,7 @@
       "id": 4429205,
       "name": "Jordan Addison",
       "position": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0,
       "projected": 11.32
      },
@@ -635,7 +627,7 @@
       "id": 2577417,
       "name": "Dak Prescott",
       "position": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0,
       "projected": 17.96
      },
@@ -659,7 +651,7 @@
       "id": 5081397,
       "name": "Dylan Sampson",
       "position": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0,
       "projected": 8.66
      },
@@ -667,7 +659,7 @@
       "id": 4837248,
       "name": "Fernando Mendoza",
       "position": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0,
       "projected": 21.2
      },
@@ -731,7 +723,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.5
+      "projected": 13.42
      },
      {
       "id": 4596448,
@@ -811,7 +803,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 6.88
+      "projected": 7.35
      },
      {
       "id": 4430871,
@@ -868,7 +860,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 13.1
+      "projected": 13.11
      },
      {
       "id": 4385690,
@@ -908,7 +900,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 15.64
+      "projected": 14.65
      },
      {
       "id": 3929630,
@@ -1050,7 +1042,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 8.09
+      "projected": 8.08
      },
      {
       "id": -16003,
@@ -1058,7 +1050,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 4.8
+      "projected": 4.9
      },
      {
       "id": 4360569,
@@ -1179,7 +1171,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 6.21
+      "projected": 6.22
      },
      {
       "id": 4832800,
@@ -1337,7 +1329,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 10.07
+      "projected": 10.05
      },
      {
       "id": -16002,
@@ -1346,14 +1338,6 @@
       "slot": "BE",
       "points": 0,
       "projected": 4.24
-     },
-     {
-      "id": 5081335,
-      "name": "Drew Stevens",
-      "position": "K",
-      "slot": "K",
-      "points": 0,
-      "projected": 0.0
      },
      {
       "id": 4576297,
@@ -1378,6 +1362,14 @@
       "slot": "BE",
       "points": 0,
       "projected": 7.35
+     },
+     {
+      "id": 4249087,
+      "name": "Matt Gay",
+      "position": "K",
+      "slot": "K",
+      "points": 0,
+      "projected": 10.7
      }
     ]
    }
@@ -1418,7 +1410,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 17.92
+      "projected": 17.91
      },
      {
       "id": 4248528,
@@ -1450,7 +1442,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 4.89
+      "projected": 4.88
      },
      {
       "id": 4710855,
@@ -1608,7 +1600,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 5.73
+      "projected": 6.92
      },
      {
       "id": 4686361,
