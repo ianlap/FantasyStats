@@ -23,7 +23,7 @@
       "position": "WR",
       "slot": "FLEX",
       "points": 0,
-      "projected": 14.44
+      "projected": 14.51
      },
      {
       "id": 4432620,
@@ -39,7 +39,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 15.95
+      "projected": 15.91
      },
      {
       "id": 4432665,
@@ -55,15 +55,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 18.21
-     },
-     {
-      "id": -16030,
-      "name": "Jaguars D/ST",
-      "position": "D/ST",
-      "slot": "BE",
-      "points": 0,
-      "projected": 5.02
+      "projected": 17.32
      },
      {
       "id": 4429615,
@@ -136,6 +128,14 @@
       "slot": "D/ST",
       "points": 0,
       "projected": 7.86
+     },
+     {
+      "id": 4426339,
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "slot": "BE",
+      "points": 0,
+      "projected": 17.45
      }
     ]
    },
@@ -149,7 +149,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 20.01
+      "projected": 19.95
      },
      {
       "id": 3043078,
@@ -165,7 +165,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 9.2
+      "projected": 9.39
      },
      {
       "id": 3915416,
@@ -221,7 +221,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 7.54
+      "projected": 7.49
      },
      {
       "id": 4432762,
@@ -318,7 +318,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.25
+      "projected": 13.16
      },
      {
       "id": 3953687,
@@ -358,7 +358,7 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 6.78
+      "projected": 6.8
      },
      {
       "id": 16737,
@@ -374,7 +374,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 18.88
+      "projected": 18.89
      },
      {
       "id": 3042519,
@@ -434,9 +434,9 @@
       "id": 4432708,
       "name": "Marvin Harrison Jr.",
       "position": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0,
-      "projected": 9.21
+      "projected": 8.77
      },
      {
       "id": 3116165,
@@ -444,15 +444,15 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 4.92
+      "projected": 4.91
      },
      {
       "id": 4429096,
       "name": "Blake Corum",
       "position": "RB",
-      "slot": "FLEX",
+      "slot": "RB",
       "points": 0,
-      "projected": 15.87
+      "projected": 16.36
      },
      {
       "id": 12483,
@@ -514,9 +514,9 @@
       "id": 4426385,
       "name": "Zach Charbonnet",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
-      "projected": 15.66
+      "projected": 0.0
      },
      {
       "id": 3917232,
@@ -532,7 +532,7 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 8.12
+      "projected": 7.74
      },
      {
       "id": 4241985,
@@ -589,7 +589,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 11.22
+      "projected": 11.23
      },
      {
       "id": 4429059,
@@ -597,7 +597,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 10.17
+      "projected": 10.21
      },
      {
       "id": 4431299,
@@ -605,7 +605,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.28
+      "projected": 12.47
      },
      {
       "id": 4432710,
@@ -629,7 +629,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 17.96
+      "projected": 18.0
      },
      {
       "id": 2971573,
@@ -637,7 +637,7 @@
       "position": "K",
       "slot": "K",
       "points": 0,
-      "projected": 10.15
+      "projected": 9.37
      },
      {
       "id": 4241389,
@@ -645,7 +645,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 19.49
+      "projected": 19.62
      },
      {
       "id": 5081397,
@@ -669,7 +669,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 6.33
+      "projected": 6.27
      },
      {
       "id": 4723820,
@@ -763,7 +763,7 @@
       "position": "D/ST",
       "slot": "BE",
       "points": 0,
-      "projected": 7.35
+      "projected": 7.31
      },
      {
       "id": 14880,
@@ -787,7 +787,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 8.75
+      "projected": 9.28
      },
      {
       "id": 4360234,
@@ -811,7 +811,7 @@
       "position": "RB",
       "slot": "FLEX",
       "points": 0,
-      "projected": 17.95
+      "projected": 17.94
      },
      {
       "id": 5220680,
@@ -876,7 +876,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 6.36
+      "projected": 6.28
      },
      {
       "id": 4685472,
@@ -884,7 +884,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.65
+      "projected": 13.66
      },
      {
       "id": 4239996,
@@ -900,7 +900,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 14.65
+      "projected": 14.67
      },
      {
       "id": 3929630,
@@ -908,7 +908,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 12.43
+      "projected": 0.0
      },
      {
       "id": 4702555,
@@ -922,7 +922,7 @@
       "id": 4426338,
       "name": "Bo Nix",
       "position": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0,
       "projected": 17.15
      },
@@ -938,7 +938,7 @@
       "id": 4429084,
       "name": "Anthony Richardson Sr.",
       "position": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0,
       "projected": 17.61
      },
@@ -970,7 +970,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 16.26
+      "projected": 16.39
      },
      {
       "id": 4239993,
@@ -1010,7 +1010,7 @@
       "position": "WR",
       "slot": "FLEX",
       "points": 0,
-      "projected": 10.37
+      "projected": 10.42
      },
      {
       "id": 4608686,
@@ -1018,7 +1018,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 11.66
+      "projected": 11.19
      },
      {
       "id": 4373678,
@@ -1050,7 +1050,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 4.9
+      "projected": 4.93
      },
      {
       "id": 4360569,
@@ -1066,7 +1066,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 12.85
+      "projected": 12.86
      },
      {
       "id": -16021,
@@ -1074,7 +1074,7 @@
       "position": "D/ST",
       "slot": "BE",
       "points": 0,
-      "projected": 4.23
+      "projected": 4.57
      },
      {
       "id": 3150744,
@@ -1163,7 +1163,7 @@
       "position": "RB",
       "slot": "FLEX",
       "points": 0,
-      "projected": 9.82
+      "projected": 9.83
      },
      {
       "id": 15818,
@@ -1187,7 +1187,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 3.75
+      "projected": 0.0
      },
      {
       "id": -16007,
@@ -1247,9 +1247,9 @@
       "id": 4723086,
       "name": "Colston Loveland",
       "position": "TE",
-      "slot": "IR",
+      "slot": "TE",
       "points": 0,
-      "projected": 0.0
+      "projected": 9.92
      },
      {
       "id": 4241478,
@@ -1257,7 +1257,7 @@
       "position": "WR",
       "slot": "FLEX",
       "points": 0,
-      "projected": 15.05
+      "projected": 15.09
      },
      {
       "id": 3128429,
@@ -1273,13 +1273,13 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 7.13
+      "projected": 7.07
      },
      {
       "id": 3916433,
       "name": "Jakobi Meyers",
       "position": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0,
       "projected": 11.53
      },
@@ -1303,7 +1303,7 @@
       "id": 4688813,
       "name": "Josh Downs",
       "position": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0,
       "projected": 8.45
      },
@@ -1343,17 +1343,9 @@
       "id": 4576297,
       "name": "AJ Barner",
       "position": "TE",
-      "slot": "TE",
-      "points": 0,
-      "projected": 7.1
-     },
-     {
-      "id": 4040761,
-      "name": "Devin Singletary",
-      "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 0.0
+      "projected": 7.15
      },
      {
       "id": 4430539,
@@ -1410,7 +1402,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 17.91
+      "projected": 17.83
      },
      {
       "id": 4248528,
@@ -1418,7 +1410,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 16.3
+      "projected": 16.29
      },
      {
       "id": 4711533,
@@ -1442,7 +1434,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 4.88
+      "projected": 4.82
      },
      {
       "id": 4710855,
@@ -1450,7 +1442,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 6.37
+      "projected": 9.01
      },
      {
       "id": 4688380,
@@ -1474,7 +1466,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 13.07
+      "projected": 12.45
      },
      {
       "id": 3116389,
@@ -1520,7 +1512,7 @@
       "position": "WR",
       "slot": "IR",
       "points": 0,
-      "projected": 11.85
+      "projected": 0.0
      },
      {
       "id": 4569173,
@@ -1536,13 +1528,13 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 7.54
+      "projected": 7.19
      },
      {
       "id": 4361741,
       "name": "Brock Purdy",
       "position": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0,
       "projected": 19.19
      },
@@ -1552,13 +1544,13 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 8.83
+      "projected": 8.43
      },
      {
       "id": 3046779,
       "name": "Jared Goff",
       "position": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0,
       "projected": 17.48
      },
@@ -1568,7 +1560,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 15.11
+      "projected": 15.12
      },
      {
       "id": 4569559,
@@ -1600,7 +1592,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 6.92
+      "projected": 6.89
      },
      {
       "id": 4686361,
@@ -1624,7 +1616,7 @@
       "position": "RB",
       "slot": "BE",
       "points": 0,
-      "projected": 6.22
+      "projected": 6.24
      },
      {
       "id": 3116164,
@@ -1648,7 +1640,7 @@
       "position": "RB",
       "slot": "FLEX",
       "points": 0,
-      "projected": 7.27
+      "projected": 13.31
      }
     ]
    }
