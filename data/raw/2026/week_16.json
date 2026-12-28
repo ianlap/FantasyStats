@@ -7,7 +7,7 @@
    "bracket": "winners",
    "home": {
     "team_id": 7,
-    "score": 86.66,
+    "score": 132.04,
     "lineup": [
      {
       "id": 4430807,
@@ -22,7 +22,7 @@
       "name": "George Pickens",
       "position": "WR",
       "slot": "FLEX",
-      "points": 0.0,
+      "points": 31.3,
       "projected": 14.5
      },
      {
@@ -30,7 +30,7 @@
       "name": "Parker Washington",
       "position": "WR",
       "slot": "WR",
-      "points": 0.0,
+      "points": 1.4,
       "projected": 16.73
      },
      {
@@ -78,7 +78,7 @@
       "name": "Trevor Lawrence",
       "position": "QB",
       "slot": "QB",
-      "points": 0.96,
+      "points": 13.64,
       "projected": 19.42
      },
      {
@@ -333,7 +333,7 @@
       "name": "Brandon Aubrey",
       "position": "K",
       "slot": "BE",
-      "points": 0.0,
+      "points": 8.0,
       "projected": 8.38
      },
      {
@@ -420,7 +420,7 @@
    },
    "away": {
     "team_id": 10,
-    "score": 135.44,
+    "score": 138.54,
     "lineup": [
      {
       "id": 4362628,
@@ -507,7 +507,7 @@
       "name": "Bhayshul Tuten",
       "position": "RB",
       "slot": "RB",
-      "points": 8.4,
+      "points": 11.5,
       "projected": 18.24
      },
      {
@@ -547,7 +547,7 @@
       "name": "J.K. Dobbins",
       "position": "RB",
       "slot": "BE",
-      "points": 0.2,
+      "points": 9.9,
       "projected": 7.6
      }
     ]
@@ -557,7 +557,7 @@
    "bracket": "winners",
    "home": {
     "team_id": 6,
-    "score": 64.44,
+    "score": 73.84,
     "lineup": [
      {
       "id": 4429795,
@@ -636,7 +636,7 @@
       "name": "Dak Prescott",
       "position": "QB",
       "slot": "BE",
-      "points": -1.68,
+      "points": 19.88,
       "projected": 17.99
      },
      {
@@ -652,7 +652,7 @@
       "name": "CeeDee Lamb",
       "position": "WR",
       "slot": "WR",
-      "points": 1.8,
+      "points": 11.2,
       "projected": 19.61
      },
      {
@@ -962,7 +962,7 @@
    },
    "away": {
     "team_id": 1,
-    "score": 83.64,
+    "score": 89.04,
     "lineup": [
      {
       "id": 4870808,
@@ -977,7 +977,7 @@
       "name": "Javonte Williams",
       "position": "RB",
       "slot": "RB",
-      "points": 0.5,
+      "points": 5.9,
       "projected": 16.35
      },
      {
@@ -1218,7 +1218,7 @@
       "name": "Cowboys D/ST",
       "position": "D/ST",
       "slot": "BE",
-      "points": 8.0,
+      "points": 3.0,
       "projected": 2.71
      },
      {
@@ -1241,7 +1241,7 @@
    },
    "away": {
     "team_id": 3,
-    "score": 82.9,
+    "score": 95.6,
     "lineup": [
      {
       "id": 4362238,
@@ -1288,7 +1288,7 @@
       "name": "Jakobi Meyers",
       "position": "WR",
       "slot": "WR",
-      "points": 2.9,
+      "points": 15.6,
       "projected": 11.54
      },
      {
@@ -1360,7 +1360,7 @@
       "name": "Brenton Strange",
       "position": "TE",
       "slot": "BE",
-      "points": 0.0,
+      "points": 7.5,
       "projected": 7.35
      },
      {
@@ -1512,7 +1512,7 @@
    },
    "away": {
     "team_id": 8,
-    "score": 83.0,
+    "score": 100.0,
     "lineup": [
      {
       "id": 16800,
@@ -1607,7 +1607,7 @@
       "name": "Cam Little",
       "position": "K",
       "slot": "K",
-      "points": 1.0,
+      "points": 18.0,
       "projected": 11.32
      },
      {
