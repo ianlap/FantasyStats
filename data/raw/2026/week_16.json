@@ -149,7 +149,7 @@
    },
    "away": {
     "team_id": 11,
-    "score": 113.92,
+    "score": 117.92,
     "lineup": [
      {
       "id": 4430878,
@@ -188,7 +188,7 @@
       "name": "Sam LaPorta",
       "position": "TE",
       "slot": "BE",
-      "points": 0,
+      "points": 5.5,
       "projected": 9.83
      },
      {
@@ -276,7 +276,7 @@
       "name": "Jake Bates",
       "position": "K",
       "slot": "K",
-      "points": 0,
+      "points": 4.0,
       "projected": 9.62
      }
     ]
@@ -286,14 +286,14 @@
    "bracket": "winners",
    "home": {
     "team_id": 5,
-    "score": 66.2,
+    "score": 93.38,
     "lineup": [
      {
       "id": 4374302,
       "name": "Amon-Ra St. Brown",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 15.4,
       "projected": 15.36
      },
      {
@@ -413,7 +413,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "slot": "QB",
-      "points": 0,
+      "points": 11.78,
       "projected": 14.69
      }
     ]
@@ -557,14 +557,14 @@
    "bracket": "winners",
    "home": {
     "team_id": 6,
-    "score": 73.84,
+    "score": 105.24,
     "lineup": [
      {
       "id": 4429795,
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "slot": "RB",
-      "points": 0,
+      "points": 24.4,
       "projected": 26.51
      },
      {
@@ -692,14 +692,14 @@
       "name": "Lions D/ST",
       "position": "D/ST",
       "slot": "D/ST",
-      "points": 0,
+      "points": 7.0,
       "projected": 7.05
      }
     ]
    },
    "away": {
     "team_id": 2,
-    "score": 103.18,
+    "score": 125.78,
     "lineup": [
      {
       "id": 4379399,
@@ -762,7 +762,7 @@
       "name": "Isaiah Likely",
       "position": "TE",
       "slot": "TE",
-      "points": 0,
+      "points": 22.6,
       "projected": 13.89
      },
      {
@@ -844,7 +844,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 9,
-    "score": 97.22,
+    "score": 113.22,
     "lineup": [
      {
       "id": 4567048,
@@ -867,7 +867,7 @@
       "name": "Jameson Williams",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 16.0,
       "projected": 14.44
      },
      {
@@ -1107,7 +1107,7 @@
    "bracket": "consolation",
    "home": {
     "team_id": 4,
-    "score": 101.38,
+    "score": 105.38,
     "lineup": [
      {
       "id": 3117251,
@@ -1138,7 +1138,7 @@
       "name": "Cam Skattebo",
       "position": "RB",
       "slot": "BE",
-      "points": 0,
+      "points": 4.3,
       "projected": 10.04
      },
      {
@@ -1230,18 +1230,18 @@
       "projected": 15.73
      },
      {
-      "id": 5082424,
-      "name": "Dominic Zvada",
+      "id": 4566158,
+      "name": "Ben Sauls",
       "position": "K",
       "slot": "K",
-      "points": 0,
-      "projected": 0.0
+      "points": 4.0,
+      "projected": 8.39
      }
     ]
    },
    "away": {
     "team_id": 3,
-    "score": 95.6,
+    "score": 102.2,
     "lineup": [
      {
       "id": 4362238,
@@ -1320,7 +1320,7 @@
       "name": "Malik Nabers",
       "position": "WR",
       "slot": "WR",
-      "points": 0,
+      "points": 6.6,
       "projected": 14.97
      },
      {
@@ -1559,7 +1559,7 @@
       "name": "Jared Goff",
       "position": "QB",
       "slot": "BE",
-      "points": 0,
+      "points": 13.0,
       "projected": 17.55
      },
      {
