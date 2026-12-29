@@ -13,7 +13,7 @@
       "id": 4430807,
       "name": "Bijan Robinson",
       "position": "RB",
-      "slot": "IR",
+      "slot": "RB",
       "points": 0,
       "projected": 18.16
      },
@@ -69,7 +69,7 @@
       "id": 4685382,
       "name": "Omarion Hampton",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
       "projected": 11.4
      },
@@ -128,14 +128,6 @@
       "slot": "BE",
       "points": 0,
       "projected": 6.77
-     },
-     {
-      "id": 3116385,
-      "name": "Joe Mixon",
-      "position": "RB",
-      "slot": "BE",
-      "points": 0,
-      "projected": 0.0
      },
      {
       "id": 4869132,
@@ -332,7 +324,7 @@
       "id": 3953687,
       "name": "Brandon Aubrey",
       "position": "K",
-      "slot": "BE",
+      "slot": "K",
       "points": 0,
       "projected": 9.07
      },
@@ -348,7 +340,7 @@
       "id": 4685247,
       "name": "Braelon Allen",
       "position": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0,
       "projected": 10.52
      },
@@ -372,7 +364,7 @@
       "id": 16737,
       "name": "Mike Evans",
       "position": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0,
       "projected": 13.1
      },
@@ -396,7 +388,7 @@
       "id": 4571557,
       "name": "Spencer Shrader",
       "position": "K",
-      "slot": "K",
+      "slot": "BE",
       "points": 0,
       "projected": 8.56
      },
@@ -850,7 +842,7 @@
       "id": 4567048,
       "name": "Kenneth Walker III",
       "position": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0,
       "projected": 21.21
      },
@@ -874,7 +866,7 @@
       "id": 4385690,
       "name": "Dalton Kincaid",
       "position": "TE",
-      "slot": "BE",
+      "slot": "TE",
       "points": 0,
       "projected": 8.99
      },
@@ -922,7 +914,7 @@
       "id": 4702555,
       "name": "Jonah Coleman",
       "position": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0,
       "projected": 12.59
      },
@@ -930,7 +922,7 @@
       "id": 4426338,
       "name": "Bo Nix",
       "position": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0,
       "projected": 16.95
      },
@@ -946,7 +938,7 @@
       "id": 4429084,
       "name": "Anthony Richardson Sr.",
       "position": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0,
       "projected": 15.18
      },
@@ -1400,7 +1392,7 @@
       "id": 3126486,
       "name": "Deebo Samuel Sr.",
       "position": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0,
       "projected": 13.53
      },
@@ -1416,7 +1408,7 @@
       "id": 4036378,
       "name": "Jordan Love",
       "position": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0,
       "projected": 16.83
      },
@@ -1464,7 +1456,7 @@
       "id": 4688380,
       "name": "Cam Ward",
       "position": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0,
       "projected": 13.54
      },
@@ -1480,7 +1472,7 @@
       "id": 4258173,
       "name": "Nico Collins",
       "position": "WR",
-      "slot": "WR",
+      "slot": "FLEX",
       "points": 0,
       "projected": 12.41
      },
@@ -1512,7 +1504,7 @@
       "id": 4699354,
       "name": "Harrison Wallace III",
       "position": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0,
       "projected": 11.28
      }
