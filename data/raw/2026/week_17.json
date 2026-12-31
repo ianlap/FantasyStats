@@ -23,7 +23,7 @@
       "position": "WR",
       "slot": "FLEX",
       "points": 0,
-      "projected": 16.25
+      "projected": 16.23
      },
      {
       "id": 4432620,
@@ -55,7 +55,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 15.01
+      "projected": 15.03
      },
      {
       "id": 4685382,
@@ -149,7 +149,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 20.95
+      "projected": 20.96
      },
      {
       "id": 3918298,
@@ -286,7 +286,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 18.23
+      "projected": 18.25
      },
      {
       "id": 4567750,
@@ -452,7 +452,7 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 9.59
+      "projected": 9.6
      },
      {
       "id": 3116365,
@@ -460,7 +460,7 @@
       "position": "TE",
       "slot": "BE",
       "points": 0,
-      "projected": 5.89
+      "projected": 5.9
      },
      {
       "id": 4036133,
@@ -516,7 +516,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 6.35
+      "projected": 6.2
      },
      {
       "id": 4038941,
@@ -557,7 +557,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 24.54
+      "projected": 24.55
      },
      {
       "id": 5083076,
@@ -645,7 +645,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 19.54
+      "projected": 19.51
      },
      {
       "id": 5081397,
@@ -739,7 +739,7 @@
       "position": "QB",
       "slot": "QB",
       "points": 0,
-      "projected": 20.48
+      "projected": 20.53
      },
      {
       "id": 4569987,
@@ -860,7 +860,7 @@
       "position": "WR",
       "slot": "FLEX",
       "points": 0,
-      "projected": 12.7
+      "projected": 12.71
      },
      {
       "id": 4385690,
@@ -1107,7 +1107,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 17.18
+      "projected": 17.17
      },
      {
       "id": 4239993,
@@ -1115,7 +1115,7 @@
       "position": "WR",
       "slot": "WR",
       "points": 0,
-      "projected": 14.26
+      "projected": 14.27
      },
      {
       "id": 3916387,
@@ -1187,7 +1187,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 3.83
+      "projected": 3.63
      },
      {
       "id": 4360569,
@@ -1203,7 +1203,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 14.46
+      "projected": 14.47
      },
      {
       "id": -16021,
@@ -1263,7 +1263,7 @@
       "id": 4361741,
       "name": "Brock Purdy",
       "position": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0,
       "projected": 21.94
      },
@@ -1281,7 +1281,7 @@
       "position": "QB",
       "slot": "BE",
       "points": 0,
-      "projected": 15.82
+      "projected": 15.81
      },
      {
       "id": 4685720,
@@ -1321,7 +1321,7 @@
       "position": "D/ST",
       "slot": "D/ST",
       "points": 0,
-      "projected": 4.94
+      "projected": 4.9
      },
      {
       "id": 4686361,
@@ -1434,7 +1434,7 @@
       "position": "WR",
       "slot": "BE",
       "points": 0,
-      "projected": 11.32
+      "projected": 11.33
      },
      {
       "id": 4688380,
@@ -1608,7 +1608,7 @@
       "position": "RB",
       "slot": "RB",
       "points": 0,
-      "projected": 12.59
+      "projected": 12.6
      },
      {
       "id": -16002,
